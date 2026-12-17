@@ -1,0 +1,25 @@
+allprojects {
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
+
+rootProject.buildDir = "../build"
+subprojects { subproject ->
+    subproject.project.buildDir = "${rootProject.buildDir}/${subproject.name}"
+    subproject.plugins.withId("com.android.library") {
+        subproject.extensions.configure("android") { androidExt ->
+            if (androidExt.compileSdk == null || androidExt.compileSdk < 36) {
+                androidExt.compileSdk = 36
+            }
+        }
+    }
+}
+subprojects {
+    project.evaluationDependsOn(":app")
+}
+
+tasks.register("clean", Delete) {
+    delete rootProject.buildDir
+}

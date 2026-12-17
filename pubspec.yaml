@@ -1,0 +1,41 @@
+name: scheduly
+description: "Scheduly: Pendamping jadwal kuliah, tugas, dan organisasi mahasiswa Universitas Jenderal Soedirman berbasis Flutter."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  get: ^4.6.6
+  sqflite: ^2.4.1
+  path: ^1.9.1
+  flutter_secure_storage: ^9.2.4
+  shared_preferences: ^2.3.5
+  webview_flutter: ^4.10.0
+  http: ^1.2.2
+  image_picker: ^1.1.2
+  flutter_local_notifications: ^18.0.1
+  timezone: ^0.10.0
+  intl: ^0.20.2
+  path_provider: ^2.1.5
+  share_plus: ^10.1.4
+  file_picker: ^10.1.0
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  fonts:
+    - family: NunitoSans
+      fonts:
+        - asset: assets/fonts/nunito_sans.ttf
+    - family: Pacifico
+      fonts:
+        - asset: assets/fonts/pacifico_regular.ttf
